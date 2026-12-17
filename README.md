@@ -8,6 +8,6 @@
 * 🇨🇦 SWE @ StubHub, Prev. Robinhood, Amazon Web Services (AWS), General Fusion
 
 
-You can find a link to my portfolio here ([simonmarcotte.github.io/simonweb](https://simonmarcotte.github.io/simonweb/))! Feel free to check it out!
+You can find a link to my portfolio here [simonmarcotte.github.io/simonweb](https://simonmarcotte.github.io/simonweb/)! Feel free to check it out!
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=simonMarcotte&hide=javascript,css,scss,html,Jupyter%20Notebook,CMake&theme=tokyonight)
